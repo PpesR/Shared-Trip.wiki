@@ -8,7 +8,7 @@ Application backend is written mostly in Java
 * The application should have 0 CSS mistakes according to CSS Validator
 #(can be tested with Android Studio Profiler))
 2.	Availability 
-* will be available 24/7 all over the world when Internet access is provided
+* will be available 90% of the time (will be down for couple of hours a week) all over the world when Internet access is provided
 * will be able to run on over 95%  Android devices
 3. Scalability 
 * search time while browsing will increase linearly depending on the number of restrictions and specifications of search
