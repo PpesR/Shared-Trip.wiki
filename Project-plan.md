@@ -33,6 +33,7 @@ After a developer has finished the part of code and has tested it themself the t
 * Project plan (Everyone, 9h)  
 * Work process (Robert, 5h)  
 ### 2nd iteration  
+These are the main objectives we foresee and need to complete. More to come as time goes on.  
 **Frontend** (work can start when we receive designs from the client)  
 * Views  
     * Log in screen (Robert, 8 hours) [#9](https://github.com/PpesR/Shared-Trip/issues/9)  
