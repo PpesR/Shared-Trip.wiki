@@ -4,3 +4,17 @@
 * Only authorized users are allowed to use the application
 * Architectural choices:
 
+Application backend is written mostly in Java
+
+
+•	– Performance (testing: Android Studio Profiler)
+•	 – Availability (will be available 24/7 all over the world when Internet access is provided, will be able to run on over 95%  Android devices)
+•	– Scalability (
+•	– Usability (will take approximately 5-10 minutes to get hold on basic functions such as browsing events, creating new  events, joining events)
+•	– Reliability (returns correct event info while browsing
+•	 – Security (sensitive information such as emails, phone numbers, browsing data etc are stored in app’s private files, which will be deleted when app is uninstalled)
+•	 – Modifiability (current users, events data will remain unchanged with new updates, bug fixes)
+•	 – Maintainability and testability
+•	– Cost
+
+(work in progress)
