@@ -12,7 +12,7 @@ Application backend is written mostly in Java
 3. Scalability 
 * search time while browsing will increase linearly depending on the number of restrictions and specifications of search
 4.	Usability 
-* will take approximately 5-10 minutes to get hold on basic application functions such as browsing events, creating new  events, joining events
+* with onboarding it will take couple of minutes to get hold on basic application functions such as browsing events, creating new  events, joining events
 5. Reliability 
 * returns correct up-to-date event info while browsing
 6. Security 
