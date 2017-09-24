@@ -20,7 +20,7 @@ Application backend is written mostly in Java
 * only authorized users are allowed to use the application
 7. Modifiability 
 * current users, events data will remain unchanged with new updates, bug fixes
-8. Maintainability and testability 
+8. Maintainability
 * users don't have to reinstall app after minor bug fixes, updates
 
 Performance, availability, response times, reliability can be checked with Android Studio Profiler and Systrace.
