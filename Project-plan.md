@@ -1,7 +1,7 @@
 # Project plan  
 ## Roles  
 The roles are subject to change as time goes on. During the first iteration everyone will be analysts. Current roles in the team:  
-**Egert Teesaar** - lead  backend developer  
+**Egert Teesaar** - lead backend developer  
 **Mark Henri Pedoson** - backend developer, lead tester  
 **Mihkel Vaino** - backend developer  
 **Robert Sepp** - frontend developer, team leader  
@@ -26,3 +26,21 @@ We will be gathering feedback from our meetings with the client, which will prob
 **What is the definition of DONE on a task**  
 After a developer has finished the part of code and has tested it themself the task will be verified by the lead tester. If everything is in order the task will be considered done.
 ## Scope  
+### 1st iteration  
+* Functional requirements (Mihkel, Mark, 3h)  
+* Use cases (Mihkel, Mark, 2h)  
+* Non-functional requirements (Egert, 4h)  
+* Project plan (Everyone, 9h)  
+* Work process (Robert, 5h)  
+### 2nd iteration  
+**Frontend** (work can start when we receive designs from the client)  
+* Views  
+    * Log in screen (Robert, 8 hours) [#9](https://github.com/PpesR/Shared-Trip/issues/9)  
+    * Exploration view (Robert, 12 hours) [#12](https://github.com/PpesR/Shared-Trip/issues/12)  
+
+**Backend**  
+* Logging in and registration  
+    * Facebook (Mihkel, 10 hours) [#7](https://github.com/PpesR/Shared-Trip/issues/7)  
+    * Google+ (Egert, 10 hours) [#8](https://github.com/PpesR/Shared-Trip/issues/8)  
+* Continuous Integration
+    * Setting up Continuous Integration (Mark, 4 hours) [#10](https://github.com/PpesR/Shared-Trip/issues/10)  
