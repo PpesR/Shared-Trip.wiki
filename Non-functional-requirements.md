@@ -11,12 +11,12 @@
 * when creating new event it will be available and be shown in less than a minute)
 #(can be tested with Android Studio Profiler))
 2.	Availability (will be available 24/7 all over the world when Internet access is provided, will be able to run on over 95%  Android devices)
-* Scalability (search time while browsing will increase linearly depending on the number of restrictions and specifications of search)
-*	Usability (will take approximately 5-10 minutes to get hold on basic functions such as browsing events, creating new  events, joining events)
-*	Reliability (returns correct up-to-date event info while browsing)
-*	Security (sensitive information such as emails, phone numbers, browsing data etc are stored in app’s private files, which will be deleted when app is uninstalled. Only authorized users are allowed to use the application)
-*	Modifiability (current users, events data will remain unchanged with new updates, bug fixes)
-*	Maintainability and testability (users don't have to reinstall app after minor bug fixes, updates)
-*	Cost
+3. Scalability (search time while browsing will increase linearly depending on the number of restrictions and specifications of search)
+4.	Usability (will take approximately 5-10 minutes to get hold on basic functions such as browsing events, creating new  events, joining events)
+5.	Reliability (returns correct up-to-date event info while browsing)
+6.	Security (sensitive information such as emails, phone numbers, browsing data etc are stored in app’s private files, which will be deleted when app is uninstalled. Only authorized users are allowed to use the application)
+7.	Modifiability (current users, events data will remain unchanged with new updates, bug fixes)
+8.	Maintainability and testability (users don't have to reinstall app after minor bug fixes, updates)
+9.	Cost
 
 (work in progress)
