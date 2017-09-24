@@ -1,6 +1,6 @@
 # Functional requirements  
 The system has two roles: creator and searcher. Users means creators and searchers combined.  
-1. The creator should be able to create events
+1. The creator should be able to create events ([Use Case #1](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-1-creating-an-event-and-finding-other-users))  
     * The event should have the following information about the trip:
         * Photo of the location
         * Short description
@@ -23,7 +23,7 @@ The system has two roles: creator and searcher. Users means creators and searche
     * There would be a list mode and a swiping mode.
         * In list mode the searcher would see trips fitting to their filters in a list.
         * In swiping mode the searcher would see trips fitting to their filters and then swiping to left or right, depending on whether they're interested or not.
-11. The searcher should be able to apply to a trip.  
+11. The searcher should be able to apply to a trip. ([Use Case #2](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-2--user-searches-and-joins-an-event))    
     * Possible to apply to multiple trips.
         * Have to be on different dates.
 12. The searcher should be able to leave the travelling group.  
