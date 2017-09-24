@@ -6,8 +6,8 @@
     Application backend is written mostly in Java
 
 
-*	Performance (testing: Android Studio Profiler)
-*	Availability (will be available 24/7 all over the world when Internet access is provided, will be able to run on over 95%  Android devices)
+1.	Performance *searching for events will show results in less than 10 seconds   (can be tested with Android Studio Profiler))
+2.	Availability (will be available 24/7 all over the world when Internet access is provided, will be able to run on over 95%  Android devices)
 * Scalability (search time while browsing will increase linearly depending on the number of restrictions and specifications of search)
 *	Usability (will take approximately 5-10 minutes to get hold on basic functions such as browsing events, creating new  events, joining events)
 *	Reliability (returns correct up-to-date event info while browsing)
