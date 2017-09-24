@@ -25,4 +25,4 @@ Application backend is written mostly in Java
 
 Performance, availability, response times, reliability can be checked with Android Studio Profiler and Systrace.
 Dalvik Debug Monitor Server shows information about running state of the application. With Traceview and dmtracedump it is possible to see which methods require most time. 
-(work in progress)
+
