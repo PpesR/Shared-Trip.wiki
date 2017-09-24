@@ -23,6 +23,5 @@ Application backend is written mostly in Java
 * current users, events data will remain unchanged with new updates, bug fixes
 8. Maintainability and testability 
 * users don't have to reinstall app after minor bug fixes, updates
-9. Cost
 
 (work in progress)
