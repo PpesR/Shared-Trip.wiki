@@ -1,14 +1,11 @@
-# Non-functional requirements  
-* The application should have 0 CSS mistakes according to CSS Validator
+## Non-functional requirements  
 
-
-* Architectural choices:
-    Application backend is written mostly in Java
-
+Application backend is written mostly in Java
 
 1.	Performance 
 * searching for events will show results in less than 10 seconds 
 * when creating new event it will be available and be shown in less than a minute)
+* The application should have 0 CSS mistakes according to CSS Validator
 #(can be tested with Android Studio Profiler))
 2.	Availability 
 * will be available 24/7 all over the world when Internet access is provided
