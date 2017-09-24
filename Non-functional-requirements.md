@@ -6,7 +6,6 @@ Application backend is written mostly in Java
 * searching for events will show results in less than 10 seconds 
 * when creating new event it will be available and be shown in less than a minute)
 * The application should have 0 CSS mistakes according to CSS Validator
-#(can be tested with Android Studio Profiler))
 2.	Availability 
 * will be available 90% of the time (will be down for couple of hours a week) all over the world when Internet access is provided
 * will be able to run on over 95%  Android devices
@@ -24,4 +23,6 @@ Application backend is written mostly in Java
 8. Maintainability and testability 
 * users don't have to reinstall app after minor bug fixes, updates
 
+Performance, availability, response times, reliability can be checked with Android Studio Profiler and Systrace.
+Dalvik Debug Monitor Server shows information about running state of the application. With Traceview and dmtracedump it is possible to see which methods require most time. 
 (work in progress)
