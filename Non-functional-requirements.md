@@ -1,6 +1,6 @@
 ## Non-functional requirements  
 
-Application backend is written mostly in Java
+Application backend is written mostly in Java, frontend Ionic, AngularJ
 
 1.	Performance 
 * searching for events will show results in less than 10 seconds 
