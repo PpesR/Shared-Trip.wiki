@@ -11,7 +11,7 @@
  ### Extensions:
 [5a] Type of event
 1) User can choose between a private and a public event
-2) User can choose to get a quick invitation code. 
+2) User can choose to get a quick invitation code.  
 [6*a] Event deletion
 1) Admin can delete the event if she so chooses.
 ## Use case 2  USER SEARCHES FOR EVENT(S)
