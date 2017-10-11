@@ -1,34 +1,34 @@
 # Functional requirements  
 The system has two roles: creator and searcher. Users means creators and searchers combined.  
-1. The creator should be able to create events ([Use Case #1](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-1-creating-an-event-and-finding-other-users))  
+1. The creator should be able to create events ([Use Case #1](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-1-event-creation-screen))  
     * The event should have the following information about the trip:
         * Photo of the location
         * Short description
         * Preferences for travelling partners (e.g vegan, smoker, with children)
 2. The creator should be able to choose whether they approve a searcher.  ([Use Case #4](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-4-accepting-users-who-wish-to-join-an-event))  
-3. The creator should be able to give a rating to the searcher after a trip.  ([Use Case #1](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-1-creating-an-event-and-finding-other-users))  
+3. The creator should be able to give a rating to the searcher after a trip.  ([Use Case #6](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-6-rating-users))  
     * So others could see how trustworthy the searcher is.
-4. The creator should be able to give away owner rights of the event to another user.  ([Use Case #1](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-1-creating-an-event-and-finding-other-users))  
-5. The creator should be able to delete searchers from the event.  ([Use Case #1](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-1-creating-an-event-and-finding-other-users))  
+4. The creator should be able to give away owner rights of the event to another user.  ([Use Case #7](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-7-leaving-the-event))  
+5. The creator should be able to delete searchers from the event.  ([Use Case #4](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-4-accepting-users-who-wish-to-join-an-event))  
     * There has to be a reasonable amount of time until the trip.
-6. The creator should be able to block searchers from the event. ([Use Case #1](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-1-creating-an-event-and-finding-other-users))  
+6. The creator should be able to block searchers from the event. ([Use Case #4](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-4-accepting-users-who-wish-to-join-an-event))  
     * Different from deleting because blocking would disallow further joining requests by the searcher.  
-7. The creator should be able to make a private event.  ([Use Case #1](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-1-creating-an-event-and-finding-other-users))  
+7. The creator should be able to make a private event.  ([Use Case #1](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-1-event-creation-screen))  
     * The private event would have a special code that could be distributed.  
     * Searchers with the join the event using the code.  
     * If the necessary amount of travellers isn't reached the creator has the option to make the event public.  
-8. The creator should be able to chat with other people in the event.  ([Use Case #1](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-1-creating-an-event-and-finding-other-users))  
-9. (Nice to have) The creator should be able to delete the event at any given time.  ([Use Case #1](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-1-creating-an-event-and-finding-other-users))  
-10. The searcher should be able to explore currently available trips.  ([Use Case #2](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-2--user-searches-and-joins-an-event))  
+8. The creator should be able to chat with other people in the event.  ([Use Case #5](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-5-event-messaging))  
+9. (Nice to have) The creator should be able to delete the event at any given time.  ([Use Case #1](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-1-event-creation-screen))  
+10. The searcher should be able to explore currently available trips.  ([Use Case #2](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-2--user-searches-for-events))  
     * There would be a list mode and a swiping mode.
         * In list mode the searcher would see trips fitting to their filters in a list.
         * In swiping mode the searcher would see trips fitting to their filters and then swiping to left or right, depending on whether they're interested or not.
-11. The searcher should be able to apply to a trip. ([Use Case #2](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-2--user-searches-and-joins-an-event))    
+11. The searcher should be able to apply to a trip. ([Use Case #2](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-2--user-searches-for-events))    
     * Possible to apply to multiple trips.
         * Have to be on different dates.
-12. The searcher should be able to leave the travelling group.  ([Use Case #2](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-2--user-searches-and-joins-an-event))  
+12. The searcher should be able to leave the travelling group.  ([Use Case #7](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-7-leaving-the-event))  
     * With a reasonable amount of time before the trip so the creator could look for a new searcher.
-13. The searcher should be able to give a rating to the creator. ([Use Case #2](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-2--user-searches-and-joins-an-event))  
+13. The searcher should be able to give a rating to the creator. ([Use Case #6](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-6-rating-users))  
     * So others could see how trustworthy the creator is. 
-14. The searcher should be able to chat with other people in the event. ([Use Case #2](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-2--user-searches-and-joins-an-event))  
-15. The users should be able to log in using their Facebook or Google+ account.  
+14. The searcher should be able to chat with other people in the event. ([Use Case #5](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-5-event-messaging))  
+15. The users should be able to log in using their Facebook or Google+ account.  ([Use Case #3](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-3-joining-the-application))
