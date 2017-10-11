@@ -24,7 +24,8 @@
 3. User joins an event and waits for the admin to approve their request.
  ### Extensions:
 [1a] Code
-1) User joined the event via the quickjoin code
+1) User joined the event via the quickjoin code  
+
 [2a] Search result
 1) User finds no results and proceeds to create his/her own event.
  ## Use case 3 JOINING THE APPLICATION 
@@ -46,7 +47,8 @@
 2. Admin can see the users rating and accept the user to the event.
  ### Extensions:
 [1a] Quickinvite
-1) When a user uses quickinvite admin is also presented a notification (for now)  
+1) When a user uses quickinvite admin is also presented a notification (for now)    
+
 [2a]
 1) Admin can deny the wish to join the event.
 2) If needed admin can kick users from event.
