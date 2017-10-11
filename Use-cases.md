@@ -1,6 +1,6 @@
 # Use cases
 ## Use case 1 EVENT CREATION SCREEN
- ### Precondition: user is logged into the app and has it opened
+ ### Precondition: User is logged into the app and has it opened
  ### Primary actor: event creator (typical user)
  ### Main Success Scenario:
 1. The user opens the event creation screen
@@ -70,5 +70,5 @@
 1. User can choose to leave the event if necessary.
 2. User can also block other participators.
  ### Extensions:
-[1a] Quickinvite
+[1a] Admin rights
 1) If the user leaving is an admin, user chooses another participator to become the new admin.
