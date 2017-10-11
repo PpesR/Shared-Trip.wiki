@@ -49,7 +49,7 @@
 [1a] Quickinvite
 1) When a user uses quickinvite admin is also presented a notification (for now)    
 
-[2a]
+[2a] Admin permission
 1) Admin can deny the wish to join the event.
 2) If needed admin can kick users from event.
 3) Admin can also ban users from ever joining the event again.
