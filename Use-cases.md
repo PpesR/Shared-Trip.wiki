@@ -38,3 +38,14 @@
 1) User finds no results and proceeds to create his/her own event.
 [4a] Event
 1) User can leave the event if necessary and block other users 
+ ## Use case 3 Joining the application 
+ ### Precondition: User has a Facebook or Google+ account
+ ### Primary actor: User who wishes to join the application
+ ### Main Success scenario: 
+1. User is greeted with an option to choose whether to use Facebook or Google+ for authentication.
+2. User enters their credentials for Facebook/Google+.
+3. User gains access to the application and to it's features.
+ ### Extensions:
+[3a] Failed login
+1) User has entered the wrong information and is given an error.
+2) User can continue to try to login again.
