@@ -5,7 +5,7 @@ The system has two roles: creator and searcher. Users means creators and searche
         * Photo of the location
         * Short description
         * Preferences for travelling partners (e.g vegan, smoker, with children)
-2. The creator should be able to choose whether they approve a searcher.  ([Use Case #1](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-1-creating-an-event-and-finding-other-users))  
+2. The creator should be able to choose whether they approve a searcher.  ([Use Case #4](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-4-accepting-users-who-wish-to-join-an-event))  
 3. The creator should be able to give a rating to the searcher after a trip.  ([Use Case #1](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-1-creating-an-event-and-finding-other-users))  
     * So others could see how trustworthy the searcher is.
 4. The creator should be able to give away owner rights of the event to another user.  ([Use Case #1](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-1-creating-an-event-and-finding-other-users))  
