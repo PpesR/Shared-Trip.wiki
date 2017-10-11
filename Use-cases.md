@@ -46,7 +46,7 @@
 2. Admin can see the users rating and accept the user to the event.
  ### Extensions:
 [1a] Quickinvite
-1) When a user uses quickinvite admin is also presented a notification (for now)
+1) When a user uses quickinvite admin is also presented a notification (for now)  
 [2a]
 1) Admin can deny the wish to join the event.
 2) If needed admin can kick users from event.
