@@ -1,4 +1,4 @@
-# Use cases
+# Use cases (*- not confirmed by the client, but has expressed interest in it)
 ## Use case 1 EVENT CREATION SCREEN ([Issue](https://github.com/PpesR/Shared-Trip/issues/18))  
  ### Precondition: User is logged into the app and has it opened
  ### Primary actor: event creator (typical user)
@@ -74,3 +74,55 @@
  ### Extensions:
 [1a] Admin rights
 1) If the user leaving is an admin, user chooses another participator to become the new admin.
+## Use case 8 EXPLORATION VIEW
+ ### Precondition: User has entered authentication information
+ ### Primary actor: Application user
+ ### Main Success scenario: 
+1. User taps on the sign in button.
+2. User is greeted with exploration window, filled with random public events.
+3. User proceeds to choose an event from the exploration window
+ ### Extensions:
+[2a] No activity
+1) User is greeted with exploration window, with no events
+[3a] Event creation
+1) User proceeds to create his/her own event
+## Use case 9 USER'S PROFILE VIEW
+ ### Precondition: User has logged into the application
+ ### Primary actor: Application user
+ ### Main Success scenario: 
+1. User taps on user own profile button.
+2. User is greeted with profile window with user's name, short description, rating.
+3*. Possibly user's profile picture. 
+ ### Extensions:
+[2a] No description and rating
+1) User needs to set up a short description about themselves and join events to get ratings from other users.
+## Use case 10 USER'S PROFILE INFO CHANGES
+ ### Precondition: User has logged into the application and has opened the profile window
+ ### Primary actor: Application user
+ ### Main Success scenario: 
+1. User taps on the change short description button.
+2. User proceeds to change his/her description.
+3*. Possibly user's profile picture changing. 
+ ### Extensions:
+[2a] No description 
+1) User proceeds to setup description since there is no information.
+[3a*] Picture
+1) Picture is taken from Google+ or Facebook account.
+## Use case 11 OTHER USER'S PROFILE INFO
+ ### Precondition: User has logged into the application and is in an event with atleast one other user.
+ ### Primary actor: Application user
+ ### Main Success scenario: 
+1. User taps on the other user to see his/her profile.
+2. User is greeted with a name, short description and a rating of that person.
+3*. Possibly a profile picture. 
+ ### Extensions:
+[2a] No description 
+1) User proceeds to setup description since there is no information.
+[2b] No rating
+1) The other user might not have a rating since it's a new person joining the application.
+## Use case 12 USER SETTINGS
+ ### Precondition: User has logged into the application 
+ ### Primary actor: Application user
+ ### Main Success scenario: 
+1. User taps on cogwheel to change settings.
+2. User is greeted with a possibility to change notification sound and visibility.
