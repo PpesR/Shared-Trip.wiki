@@ -103,8 +103,7 @@
  ### Primary actor: Application user
  ### Main Success scenario: 
 1. User taps on the change short description button.
-2. User proceeds to change his/her description.
-
+2. User proceeds to change his/her description.  
 3*. Possibly user's profile picture changing. 
  ### Extensions:
 [2a] No description 
