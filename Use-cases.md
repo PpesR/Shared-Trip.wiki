@@ -104,7 +104,7 @@
  ### Main Success scenario: 
 1. User taps on the change short description button.
 2. User proceeds to change his/her description.  
-3*. Possibly user's profile picture changing. 
+3. Possibly user's profile picture changing. 
  ### Extensions:
 [2a] No description 
 1) User proceeds to setup description since there is no information.  
@@ -116,8 +116,8 @@
  ### Primary actor: Application user
  ### Main Success scenario: 
 1. User taps on the other user to see his/her profile.
-2. User is greeted with a name, short description and a rating of that person.
-3*. Possibly a profile picture. 
+2. User is greeted with a name, short description and a rating of that person.  
+3. Possibly a profile picture. 
  ### Extensions:
 [2a] No description 
 1) User proceeds to setup description since there is no information.  
