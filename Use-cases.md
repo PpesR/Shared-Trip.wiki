@@ -93,7 +93,7 @@
  ### Primary actor: Application user
  ### Main Success scenario: 
 1. User taps on user own profile button.
-2. User is greeted with profile window with user's name, short description, rating.  
+2. User is greeted with profile window with user's name, short description, rating.
 3.* Possibly user's profile picture.  
  ### Extensions:
 [2a] No description and rating
