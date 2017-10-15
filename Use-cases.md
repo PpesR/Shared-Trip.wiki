@@ -59,13 +59,13 @@
  ### Main Success scenario: 
 1. Admin can message all the participators at once in a message box
 2. Participators can also take part in the messaging.
-## Use case 6 RATING USERS ([Issue](https://github.com/PpesR/Shared-Trip/issues/22)
+## Use case 6 RATING USERS ([Issue](https://github.com/PpesR/Shared-Trip/issues/22))
  ### Precondition: Event has ended 
  ### Primary actor: Event admin and participators
  ### Main Success scenario: 
 1. Admin can give ratings to participators which will other users know their experience.
 2. Event participators can also rate other participators including the event admin.
-## Use case 7 LEAVING THE EVENT ([Issue]([Issue](https://github.com/PpesR/Shared-Trip/issues/23))
+## Use case 7 LEAVING THE EVENT ([Issue](https://github.com/PpesR/Shared-Trip/issues/23))
  ### Precondition: User is part of an event (including admin)
  ### Primary actor: Event admin and event participators
  ### Main Success scenario: 
