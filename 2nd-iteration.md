@@ -1,2 +1,9 @@
-## 2nd iteration
-**- Coming soon -**
+## 2nd iteration  
+**Continuous Integration**  
+We are using Nevercode as our CI. Managed to break the first version, but got it working again.
+**Detailed requirements**  
+[Use Cases](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-2--user-searches-for-events) have been added for [functional requirements](https://github.com/PpesR/Shared-Trip/wiki/Functional-requirements).  
+**UI wireframes/mockups**  
+Our client will provide us the designs, we should get them in the first week of the third iteration.  
+**Release notes** 
+The release notes can be seen [here](https://github.com/PpesR/Shared-Trip/wiki/Release-notes).  
