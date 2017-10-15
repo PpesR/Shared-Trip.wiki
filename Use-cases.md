@@ -15,7 +15,7 @@
 
 [6*a] Event deletion
 1) Admin can delete the event if she so chooses.
-## Use case 2  USER SEARCHES FOR EVENT(S)
+## Use case 2  USER SEARCHES FOR EVENT(S) ([Issue](https://github.com/PpesR/Shared-Trip/issues/19))
  ### Precondition: User has the application opened
  ### Primary actor: User who wishes to join an event
  ### Main Success scenario: 
