@@ -38,7 +38,8 @@ These are the main objectives we foresee and need to complete. More to come as t
 * Views  
     * Log in screen (Robert, 8 hours) [#9](https://github.com/PpesR/Shared-Trip/issues/9)  
     * Exploration view (Robert, 12 hours) [#12](https://github.com/PpesR/Shared-Trip/issues/12)  
-
+    * UML diagram (Mihkel, 2 hours) [#13](https://github.com/PpesR/Shared-Trip/blob/master/UML_diagram.png)
+    
 **Backend**  
 * Logging in and registration  
     * Facebook (Mihkel, 10 hours) [#7](https://github.com/PpesR/Shared-Trip/issues/7)  
