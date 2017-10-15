@@ -85,6 +85,7 @@
  ### Extensions:
 [2a] No activity
 1) User is greeted with exploration window, with no events
+
 [3a] Event creation
 1) User proceeds to create his/her own event
 ## Use case 9 USER'S PROFILE VIEW
