@@ -108,7 +108,8 @@
 3*. Possibly user's profile picture changing. 
  ### Extensions:
 [2a] No description 
-1) User proceeds to setup description since there is no information.
+1) User proceeds to setup description since there is no information.  
+
 [3a*] Picture
 1) Picture is taken from Google+ or Facebook account.
 ## Use case 11 OTHER USER'S PROFILE INFO
@@ -120,7 +121,8 @@
 3*. Possibly a profile picture. 
  ### Extensions:
 [2a] No description 
-1) User proceeds to setup description since there is no information.
+1) User proceeds to setup description since there is no information.  
+
 [2b] No rating
 1) The other user might not have a rating since it's a new person joining the application.
 ## Use case 12 USER SETTINGS
