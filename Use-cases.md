@@ -94,7 +94,7 @@
  ### Main Success scenario: 
 1. User taps on user own profile button.
 2. User is greeted with profile window with user's name, short description, rating.  
-3.\* Possibly user's profile picture.  
+3. \* Possibly user's profile picture.  
  ### Extensions:
 [2a] No description and rating
 1) User needs to set up a short description about themselves and join events to get ratings from other users.
@@ -104,7 +104,7 @@
  ### Main Success scenario: 
 1. User taps on the change short description button.
 2. User proceeds to change his/her description.  
-3.\* Possibly user's profile picture changing. 
+3. \* Possibly user's profile picture changing. 
  ### Extensions:
 [2a] No description 
 1) User proceeds to setup description since there is no information.  
@@ -117,7 +117,7 @@
  ### Main Success scenario: 
 1. User taps on the other user to see his/her profile.
 2. User is greeted with a name, short description and a rating of that person.  
-3.\* Possibly a profile picture. 
+3. \* Possibly a profile picture. 
  ### Extensions:
 [2a] No description 
 1) User proceeds to setup description since there is no information.  
