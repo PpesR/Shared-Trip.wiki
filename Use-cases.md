@@ -1,4 +1,5 @@
-# Use cases (*- not confirmed by the client, but has expressed interest in it)
+# Use cases 
+(*- not confirmed by the client, but has expressed interest in it)
 ## Use case 1 EVENT CREATION SCREEN ([Issue](https://github.com/PpesR/Shared-Trip/issues/18))  
  ### Precondition: User is logged into the app and has it opened
  ### Primary actor: event creator (typical user)
