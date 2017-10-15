@@ -39,7 +39,7 @@
 [3a] Failed login
 1) User has entered the wrong information and is given an error.
 2) User can continue to try to login again.
-## Use case 4 ACCEPTING USERS WHO WISH TO JOIN AN EVENT 
+## Use case 4 ACCEPTING USERS WHO WISH TO JOIN AN EVENT ([Issue](https://github.com/PpesR/Shared-Trip/issues/20))
  ### Precondition: User has an event setup and is waiting for people to join
  ### Primary actor: Event admin
  ### Main Success scenario: 
@@ -53,19 +53,19 @@
 1) Admin can deny the wish to join the event.
 2) If needed admin can kick users from event.
 3) Admin can also ban users from ever joining the event again.
-## Use case 5 EVENT MESSAGING 
+## Use case 5 EVENT MESSAGING ([Issue](https://github.com/PpesR/Shared-Trip/issues/21))
  ### Precondition: Existing event with admin and other user(s)
  ### Primary actor: Event admin and participators
  ### Main Success scenario: 
 1. Admin can message all the participators at once in a message box
 2. Participators can also take part in the messaging.
-## Use case 6 RATING USERS
+## Use case 6 RATING USERS ([Issue](https://github.com/PpesR/Shared-Trip/issues/22)
  ### Precondition: Event has ended 
  ### Primary actor: Event admin and participators
  ### Main Success scenario: 
 1. Admin can give ratings to participators which will other users know their experience.
 2. Event participators can also rate other participators including the event admin.
-## Use case 7 LEAVING THE EVENT
+## Use case 7 LEAVING THE EVENT ([Issue]([Issue](https://github.com/PpesR/Shared-Trip/issues/23))
  ### Precondition: User is part of an event (including admin)
  ### Primary actor: Event admin and event participators
  ### Main Success scenario: 
