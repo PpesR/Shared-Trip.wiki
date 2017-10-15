@@ -28,7 +28,7 @@
 
 [2a] Search result
 1) User finds no results and proceeds to create his/her own event.
- ## Use case 3 JOINING THE APPLICATION 
+ ## Use case 3 JOINING THE APPLICATION ([Issue(1)](https://github.com/PpesR/Shared-Trip/issues/8)) ([Issue(2)](https://github.com/PpesR/Shared-Trip/issues/7))
  ### Precondition: User has a Facebook or Google+ account
  ### Primary actor: User who wishes to join the application
  ### Main Success scenario: 
