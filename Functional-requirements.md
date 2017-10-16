@@ -40,5 +40,5 @@ The system has two roles: creator and searcher. Users means creators and searche
     * Users should be able to edit their own name and short description.
         * Possibly a picture aswell \*.
 17. Users should be able to access settings in the application. ([Use Case #12](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-12-user-settings))
-    * Users can change the notification sound and visibility.
+    * Users can change the notification sound and exclamation mark visibility which shows if there is any action (event join request, message etc.).
         * Users can change the sound volume and exclamation mark visibility by turning it on or off.
