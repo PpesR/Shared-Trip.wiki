@@ -32,7 +32,7 @@ The system has two roles: creator and searcher. Users means creators and searche
     * So others could see how trustworthy the creator is. 
 14. The searcher should be able to chat with other people in the event. ([Use Case #5](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-5-event-messaging-issue))  
 15. The users should be able to log in using their Facebook or Google+ account.  ([Use Case #3](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-3-joining-the-application-issue1-issue2))
-16. User should have a profile window. ([Use Case #9](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-9-users-profile-view-issue)) ([Use Case #10]https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-10-users-profile-info-changes-issue)) ([Use Case #11](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-11-other-users-profile-info-issue))
+16. User should have a profile window. ([Use Case #9](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-9-users-profile-view-issue)) ([Use Case #10](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-10-users-profile-info-changes-issue)) ([Use Case #11](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-11-other-users-profile-info-issue))
     * Users have a name, short description and a rating on their profiles.
         * Possibly a picture aswell \*.
     * Users should be able to see other users profile aswell when they are in the same event.
