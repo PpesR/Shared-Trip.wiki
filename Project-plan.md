@@ -6,7 +6,7 @@ The roles are subject to change as time goes on. During the first iteration ever
 **Mihkel Vaino** - backend developer  
 **Robert Sepp** - frontend developer, team leader  
 ## Communication means  
-For team communication we'll be using Facebook Messenger in addition we'll be having weekly meetups. Communication with the client is via Skype and meetings as needed.  
+For team communication we'll be using Facebook Messenger in addition we'll be having weekly meetups. Communication with the client is via Skype and meetings as needed.  Slack got added aswell, because we can have automated builds sent to there from Nevercode.
 ## Work process  
 **How and using what materials the customer is going to understand what you are going to build**  
 We'll be showing the client demos at meetings as we progress. If there are times we don't have anything to show then we will send a short progress report to the client.  
