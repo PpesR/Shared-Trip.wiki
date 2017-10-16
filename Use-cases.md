@@ -88,7 +88,7 @@
 
 [3a] Event creation
 1) User proceeds to create his/her own event
-## Use case 9 USER'S PROFILE VIEW
+## Use case 9 USER'S PROFILE VIEW ([Issue](https://github.com/PpesR/Shared-Trip/issues/25))
  ### Precondition: User has logged into the application
  ### Primary actor: Application user
  ### Main Success scenario: 
@@ -98,7 +98,7 @@
  ### Extensions:
 [2a] No description and rating
 1) User needs to set up a short description about themselves and join events to get ratings from other users.
-## Use case 10 USER'S PROFILE INFO CHANGES
+## Use case 10 USER'S PROFILE INFO CHANGES ([Issue](https://github.com/PpesR/Shared-Trip/issues/26))
  ### Precondition: User has logged into the application and has opened the profile window
  ### Primary actor: Application user
  ### Main Success scenario: 
@@ -111,7 +111,7 @@
 
 [3a*] Picture
 1) Picture is taken from Google+ or Facebook account.
-## Use case 11 OTHER USER'S PROFILE INFO
+## Use case 11 OTHER USER'S PROFILE INFO ([Issue](https://github.com/PpesR/Shared-Trip/issues/27))
  ### Precondition: User has logged into the application and is in an event with atleast one other user.
  ### Primary actor: Application user
  ### Main Success scenario: 
@@ -124,14 +124,14 @@
 
 [2b] No rating
 1) The other user might not have a rating since it's a new person joining the application.
-## Use case 12 USER SETTINGS
+## Use case 12 USER SETTINGS ([Issue](https://github.com/PpesR/Shared-Trip/issues/28))
  ### Precondition: User has logged into the application 
  ### Primary actor: Application user
  ### Main Success scenario: 
 1. User taps on cogwheel to change settings.
 2. User is greeted with a possibility to change notification sound and exclamation mark visibility which shows if there is any action (event join request, message etc.).
 3. User can change notification volume and an exclamation mark on or off.
-## Use case 13 USER GETS NOTIFICATION WHEN USER JOINS EVENT/ MESSAGES
+## Use case 13 USER GETS NOTIFICATION WHEN USER JOINS EVENT/ MESSAGES ([Issue](https://github.com/PpesR/Shared-Trip/issues/29)) ([Issue](https://github.com/PpesR/Shared-Trip/issues/30))
  ### Precondition: User has an event / has joined an event
  ### Primary actor: Application user
  ### Main Success scenario: 
