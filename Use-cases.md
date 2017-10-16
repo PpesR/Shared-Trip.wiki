@@ -129,5 +129,5 @@
  ### Primary actor: Application user
  ### Main Success scenario: 
 1. User taps on cogwheel to change settings.
-2. User is greeted with a possibility to change notification sound and visibility.
+2. User is greeted with a possibility to change notification sound and exclamation mark visibility which shows if there is any action (event join request, message etc.).
 3. User can change notification volume and a exclamation mark that is optional.
