@@ -46,3 +46,23 @@ These are the main objectives we foresee and need to complete. More to come as t
     * Google+ (Egert, 10 hours) [#8](https://github.com/PpesR/Shared-Trip/issues/8)  
 * Continuous Integration
     * Setting up Continuous Integration (Mark, 4 hours) [#10](https://github.com/PpesR/Shared-Trip/issues/10)  
+### 3rd iteration  
+As the second iteration wasn't the most successful one, we will have to move some tasks. The most notable features will be listed below, but more can be seen at the [project view](https://github.com/PpesR/Shared-Trip/projects/3).
+**Frontend** (work can start when we receive designs from the client)  
+* Views  
+    * Log in screen (Robert, 8 hours) [#9](https://github.com/PpesR/Shared-Trip/issues/9)  
+    * Exploration view (Robert, 12 hours) [#12](https://github.com/PpesR/Shared-Trip/issues/12)  
+
+**Backend**  
+* Core functionality  
+    * Looking for new events (Mark, 6 hours) [#19](https://github.com/PpesR/Shared-Trip/issues/19)
+    * Creating new events (Egert, 8 hours) [#18](https://github.com/PpesR/Shared-Trip/issues/18)
+    * Joining an event (Egert, 6 hours) [#24](https://github.com/PpesR/Shared-Trip/issues/24)
+* Logging in and registration  
+    * Facebook (Mihkel, 10 hours) [#7](https://github.com/PpesR/Shared-Trip/issues/7)  
+### 4th iteration  
+The fourth iteration will mostly consist of features that are low priority.  
+* Adding an inside application chatting function  
+* The admin is able to delete the event they created  
+* Create onboarding for new users  
+* Ban a user from joining the event again
