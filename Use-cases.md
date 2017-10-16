@@ -131,7 +131,7 @@
 1. User taps on cogwheel to change settings.
 2. User is greeted with a possibility to change notification sound and exclamation mark visibility which shows if there is any action (event join request, message etc.).
 3. User can change notification volume and an exclamation mark on or off.
-## Use case 13 USER GETS NOTIFICATION WHEN USER JOINS EVENT/ MESSAGES ([Issue](https://github.com/PpesR/Shared-Trip/issues/29)) ([Issue](https://github.com/PpesR/Shared-Trip/issues/30))
+## Use case 13 USER GETS NOTIFICATION WHEN USER JOINS EVENT/ MESSAGES ([Issue (1)](https://github.com/PpesR/Shared-Trip/issues/29)) ([Issue (2)](https://github.com/PpesR/Shared-Trip/issues/30))
  ### Precondition: User has an event / has joined an event
  ### Primary actor: Application user
  ### Main Success scenario: 
