@@ -1,4 +1,4 @@
-# Intalling on an Adroid phone
+# Intalling on an Android phone
 **Requirements** 
 * Android phone  
 
