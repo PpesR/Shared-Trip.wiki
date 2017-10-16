@@ -42,3 +42,6 @@ The system has two roles: creator and searcher. Users means creators and searche
 17. Users should be able to access settings in the application. ([Use Case #12](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-12-user-settings))
     * Users can change the notification sound and exclamation mark visibility which shows if there is any action (event join request, message etc.).
         * Users can change the sound volume and exclamation mark visibility by turning it on or off.
+18. User should get notifications upon events. ([Use Case #13](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-13-user-gets-notification-when-user-joins-event-messages))
+    * Users get notification with sound and exclamation mark when event happens.
+        * Events such as event join request/ event message/ user gets rated.
