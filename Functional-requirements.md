@@ -19,7 +19,7 @@ The system has two roles: creator and searcher. Users means creators and searche
     * If the necessary amount of travellers isn't reached the creator has the option to make the event public.  
 8. The creator should be able to chat with other people in the event.  ([Use Case #5](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-5-event-messaging))  
 9. (Nice to have) The creator should be able to delete the event at any given time.  ([Use Case #1](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-1-event-creation-screen))  
-10. The searcher should be able to explore currently available trips.  ([Use Case #2](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-2--user-searches-for-events))  
+10. The searcher should be able to explore currently available trips.  ([Use Case #2](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-2--user-searches-for-events))  ([Use Case #8](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-8-exploration-view))
     * There would be a list mode and a swiping mode.
         * In list mode the searcher would see trips fitting to their filters in a list.
         * In swiping mode the searcher would see trips fitting to their filters and then swiping to left or right, depending on whether they're interested or not.
@@ -32,3 +32,4 @@ The system has two roles: creator and searcher. Users means creators and searche
     * So others could see how trustworthy the creator is. 
 14. The searcher should be able to chat with other people in the event. ([Use Case #5](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-5-event-messaging))  
 15. The users should be able to log in using their Facebook or Google+ account.  ([Use Case #3](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-3-joining-the-application))
+16. 
