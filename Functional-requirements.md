@@ -32,4 +32,10 @@ The system has two roles: creator and searcher. Users means creators and searche
     * So others could see how trustworthy the creator is. 
 14. The searcher should be able to chat with other people in the event. ([Use Case #5](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-5-event-messaging))  
 15. The users should be able to log in using their Facebook or Google+ account.  ([Use Case #3](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-3-joining-the-application))
-16. 
+16. User should have a profile window. ([Use Case #9](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-9-users-profile-view)) ([Use Case #10](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-10-users-profile-info-changes)) ([Use Case #11](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-11-other-users-profile-info))
+    * Users have a name, short description and a rating on their profiles.
+        * Possibly a picture aswell \*.
+    * Users should be able to see other users profile aswell when they are in the same event.
+        * Or wishing to accept/deny an user to their event.
+    * Users should be able to edit their own name and short description.
+        * Possibly a picture aswell \*.
