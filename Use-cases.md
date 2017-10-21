@@ -75,7 +75,7 @@
  ### Extensions:
 [1a] Admin rights
 1) If the user leaving is an admin, user chooses another participator to become the new admin.
-## Use case 8 EXPLORATION VIEW ([Issue](https://github.com/PpesR/Shared-Trip/issues/12))
+## Use case 8 EXPLORATION VIEW ([Issue](https://github.com/PpesR/Shared-Trip/issues/12))([View](https://github.com/PpesR/Shared-Trip/wiki/Application-designs#exploration-view))
  ### Precondition: User has entered authentication information
  ### Primary actor: Application user
  ### Main Success scenario: 
