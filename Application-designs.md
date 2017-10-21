@@ -1,2 +1,2 @@
 ## Exploration view
-![](https://imgur.com/a/UMWeo)
+![](https://i.imgur.com/ri9Uk3Y.png)
