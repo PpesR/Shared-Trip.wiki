@@ -16,7 +16,7 @@
 
 [6*a] Event deletion
 1) Admin can delete the event if she so chooses.
-## Use case 2  USER SEARCHES FOR EVENT(S) ([Issue](https://github.com/PpesR/Shared-Trip/issues/19))([View,Event's info](https://github.com/PpesR/Shared-Trip/wiki/Application-designs#event-view))[(Marvel link)](https://marvelapp.com/2c02ibd/screen/33806698)
+## Use case 2  USER SEARCHES FOR EVENT(S) ([Issue](https://github.com/PpesR/Shared-Trip/issues/19))([View, Event's info](https://github.com/PpesR/Shared-Trip/wiki/Application-designs#event-view))[(Marvel link)](https://marvelapp.com/2c02ibd/screen/33806698)
  ### Precondition: User has the application opened
  ### Primary actor: User who wishes to join an event
  ### Main Success scenario: 
@@ -29,7 +29,7 @@
 
 [2a] Search result
 1) User finds no results and proceeds to create his/her own event.
- ## Use case 3 JOINING THE APPLICATION ([Issue(1)](https://github.com/PpesR/Shared-Trip/issues/8)) ([Issue(2)](https://github.com/PpesR/Shared-Trip/issues/7))[(View)](https://marvelapp.com/2c02ibd/screen/33812441)
+ ## Use case 3 JOINING THE APPLICATION ([Issue (1)](https://github.com/PpesR/Shared-Trip/issues/8), [Issue (2)](https://github.com/PpesR/Shared-Trip/issues/7))[(View)](https://marvelapp.com/2c02ibd/screen/33812441)
  ### Precondition: User has a Facebook or Google+ account
  ### Primary actor: User who wishes to join the application
  ### Main Success scenario: 
@@ -131,7 +131,7 @@
 1. User taps on cogwheel to change settings.
 2. User is greeted with a possibility to change notification sound and exclamation mark visibility which shows if there is any action (event join request, message etc.).
 3. User can change notification volume and an exclamation mark on or off.
-## Use case 13 USER GETS NOTIFICATION WHEN USER JOINS EVENT/ MESSAGES ([Issue (1)](https://github.com/PpesR/Shared-Trip/issues/29)) ([Issue (2)](https://github.com/PpesR/Shared-Trip/issues/30))
+## Use case 13 USER GETS NOTIFICATION WHEN USER JOINS EVENT/ MESSAGES ([Issue (1)](https://github.com/PpesR/Shared-Trip/issues/29), [Issue (2)](https://github.com/PpesR/Shared-Trip/issues/30))
  ### Precondition: User has an event / has joined an event
  ### Primary actor: Application user
  ### Main Success scenario: 
