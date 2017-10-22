@@ -1,6 +1,6 @@
 # Use cases 
 (*- not confirmed by the client, but has expressed interest in it)
-## Use case 1 EVENT CREATION SCREEN ([Issue](https://github.com/PpesR/Shared-Trip/issues/18))  
+## Use case 1 EVENT CREATION SCREEN ([Issue](https://github.com/PpesR/Shared-Trip/issues/18))[(View)](https://marvelapp.com/2c02ibd/screen/33811687)  
  ### Precondition: User is logged into the app and has it opened
  ### Primary actor: event creator (typical user)
  ### Main Success Scenario:
@@ -16,7 +16,7 @@
 
 [6*a] Event deletion
 1) Admin can delete the event if she so chooses.
-## Use case 2  USER SEARCHES FOR EVENT(S) ([Issue](https://github.com/PpesR/Shared-Trip/issues/19))([View,Event's info](https://github.com/PpesR/Shared-Trip/wiki/Application-designs#event-view))
+## Use case 2  USER SEARCHES FOR EVENT(S) ([Issue](https://github.com/PpesR/Shared-Trip/issues/19))([View,Event's info](https://github.com/PpesR/Shared-Trip/wiki/Application-designs#event-view))[(Marvel link)](https://marvelapp.com/2c02ibd/screen/33806698)
  ### Precondition: User has the application opened
  ### Primary actor: User who wishes to join an event
  ### Main Success scenario: 
@@ -29,7 +29,7 @@
 
 [2a] Search result
 1) User finds no results and proceeds to create his/her own event.
- ## Use case 3 JOINING THE APPLICATION ([Issue(1)](https://github.com/PpesR/Shared-Trip/issues/8)) ([Issue(2)](https://github.com/PpesR/Shared-Trip/issues/7))
+ ## Use case 3 JOINING THE APPLICATION ([Issue(1)](https://github.com/PpesR/Shared-Trip/issues/8)) ([Issue(2)](https://github.com/PpesR/Shared-Trip/issues/7))[(View)](https://marvelapp.com/2c02ibd/screen/33812441)
  ### Precondition: User has a Facebook or Google+ account
  ### Primary actor: User who wishes to join the application
  ### Main Success scenario: 
@@ -66,7 +66,7 @@
  ### Main Success scenario: 
 1. Admin can give ratings to participators which will other users know their experience.
 2. Event participators can also rate other participators including the event admin.
-## Use case 7 LEAVING THE EVENT ([Issue](https://github.com/PpesR/Shared-Trip/issues/23))
+## Use case 7 LEAVING THE EVENT ([Issue](https://github.com/PpesR/Shared-Trip/issues/23))[(View)](https://marvelapp.com/2c02ibd/screen/33812539)
  ### Precondition: User is part of an event (including admin)
  ### Primary actor: Event admin and event participators
  ### Main Success scenario: 
@@ -75,7 +75,7 @@
  ### Extensions:
 [1a] Admin rights
 1) If the user leaving is an admin, user chooses another participator to become the new admin.
-## Use case 8 EXPLORATION VIEW ([Issue](https://github.com/PpesR/Shared-Trip/issues/12))([View](https://github.com/PpesR/Shared-Trip/wiki/Application-designs#exploration-view))
+## Use case 8 EXPLORATION VIEW ([Issue](https://github.com/PpesR/Shared-Trip/issues/12))([View](https://github.com/PpesR/Shared-Trip/wiki/Application-designs#exploration-view))[(Marvel link)](https://marvelapp.com/2c02ibd/screen/33806632)
  ### Precondition: User has entered authentication information
  ### Primary actor: Application user
  ### Main Success scenario: 
@@ -88,7 +88,7 @@
 
 [3a] Event creation
 1) User proceeds to create his/her own event
-## Use case 9 USER'S PROFILE VIEW ([Issue](https://github.com/PpesR/Shared-Trip/issues/25))
+## Use case 9 USER'S PROFILE VIEW ([Issue](https://github.com/PpesR/Shared-Trip/issues/25))[(View)](https://marvelapp.com/2c02ibd/screen/33813247)
  ### Precondition: User has logged into the application
  ### Primary actor: Application user
  ### Main Success scenario: 
@@ -98,7 +98,7 @@
  ### Extensions:
 [2a] No description and rating
 1) User needs to set up a short description about themselves and join events to get ratings from other users.
-## Use case 10 USER'S PROFILE INFO CHANGES ([Issue](https://github.com/PpesR/Shared-Trip/issues/26))
+## Use case 10 USER'S PROFILE INFO CHANGES ([Issue](https://github.com/PpesR/Shared-Trip/issues/26))[(View)](https://marvelapp.com/2c02ibd/screen/33813247)
  ### Precondition: User has logged into the application and has opened the profile window
  ### Primary actor: Application user
  ### Main Success scenario: 
@@ -124,7 +124,7 @@
 
 [2b] No rating
 1) The other user might not have a rating since it's a new person joining the application.
-## Use case 12 USER SETTINGS ([Issue](https://github.com/PpesR/Shared-Trip/issues/28))
+## Use case 12 USER SETTINGS ([Issue](https://github.com/PpesR/Shared-Trip/issues/28))[(View)](https://marvelapp.com/2c02ibd/screen/33813389)
  ### Precondition: User has logged into the application 
  ### Primary actor: Application user
  ### Main Success scenario: 
