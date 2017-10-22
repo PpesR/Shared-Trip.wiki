@@ -16,13 +16,14 @@
 
 [6*a] Event deletion
 1) Admin can delete the event if she so chooses.
-## Use case 2  USER SEARCHES FOR EVENT(S) ([Issue](https://github.com/PpesR/Shared-Trip/issues/19))([View, Event's info](https://github.com/PpesR/Shared-Trip/wiki/Application-designs#event-view))[(Marvel link)](https://marvelapp.com/2c02ibd/screen/33806698)
+## Use case 2  USER SEARCHES FOR EVENT(S) ([Issue](https://github.com/PpesR/Shared-Trip/issues/19))([View, Event's info](https://github.com/PpesR/Shared-Trip/wiki/Application-designs#event-view))  
  ### Precondition: User has the application opened
  ### Primary actor: User who wishes to join an event
  ### Main Success scenario: 
 1. User opens the search function.
 2. User enters keywords for a desired event type and is given results.
-3. User joins an event and waits for the admin to approve their request.
+3. User finds a fitting event. [(View)](https://marvelapp.com/2c02ibd/screen/33806631)  
+4. User join it and waits for the admin to approve their request. [(View)](https://marvelapp.com/2c02ibd/screen/33806698)  
  ### Extensions:
 [1a] Code
 1) User joined the event via the quickjoin code  
@@ -44,8 +45,8 @@
  ### Precondition: User has an event setup and is waiting for people to join
  ### Primary actor: Event admin
  ### Main Success scenario: 
-1. Admin is given a notification that another user wishes to join the event.
-2. Admin can see the users rating and accept the user to the event.
+1. Admin is given a notification that another user wishes to join the event. [(View)](https://marvelapp.com/2c02ibd/screen/33819900)  
+2. Admin can see the users rating and accept the user to the event.[(View)](https://marvelapp.com/2c02ibd/screen/33819955)  
  ### Extensions:
 [1a] Quickinvite
 1) When a user uses quickinvite admin is also presented a notification (for now)    
@@ -53,8 +54,8 @@
 [2a] Admin permission
 1) Admin can deny the wish to join the event.
 2) If needed admin can kick users from event.
-3) Admin can also ban users from ever joining the event again.
-## Use case 5 EVENT MESSAGING ([Issue](https://github.com/PpesR/Shared-Trip/issues/21))
+3) Admin can also ban users from ever joining the event again. [(View)](https://marvelapp.com/2c02ibd/screen/33821041)  
+## Use case 5 EVENT MESSAGING ([Issue](https://github.com/PpesR/Shared-Trip/issues/21)) [(View)](https://marvelapp.com/2c02ibd/screen/33819954)  
  ### Precondition: Existing event with admin and other user(s)
  ### Primary actor: Event admin and participators
  ### Main Success scenario: 
