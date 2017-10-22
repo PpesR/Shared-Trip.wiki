@@ -73,7 +73,7 @@
 1. Admin can give ratings to participators which will other users know their experience.
 2. Event participators can also rate other participators including the event admin.  
 
-## Use case 7 LEAVING THE EVENT ([Issue](https://github.com/PpesR/Shared-Trip/issues/23))[(View)](https://marvelapp.com/2c02ibd/screen/33812539)
+## Use case 7 LEAVING THE EVENT ([Issue](https://github.com/PpesR/Shared-Trip/issues/23))[(View)](https://marvelapp.com/2c02ibd/screen/33819771)
  ### Precondition: User is part of an event (including admin)
  ### Primary actor: Event admin and event participators
  ### Main Success scenario: 
