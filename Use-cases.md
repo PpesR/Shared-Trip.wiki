@@ -44,7 +44,7 @@
 1) User has entered the wrong information and is given an error.
 2) User can continue to try to login again.  
 
-## Use case 4 ACCEPTING USERS WHO WISH TO JOIN AN EVENT ([Issue](https://github.com/PpesR/Shared-Trip/issues/20)) [(View)](https://marvelapp.com/2c02ibd/screen/33823552)
+## Use case 4 ACCEPTING USERS WHO WISH TO JOIN AN EVENT ([Issue](https://github.com/PpesR/Shared-Trip/issues/20)) [(View)](https://marvelapp.com/2c02ibd/screen/33819955)
  ### Precondition: User has an event setup and is waiting for people to join
  ### Primary actor: Event admin
  ### Main Success scenario: 
