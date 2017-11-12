@@ -1,15 +1,21 @@
 # Release notes  
+## Third iteration  
+**Current features**
+* Logging in using Facebook  
+* Create a new event (with or without a picture)  
+* See the event that was created  
+* Join an event  
+* New designs  
+* Search function  
+* Possible to move around using the navigation bar  
+
+**Known bugs**  
+* Navigation bar doesn't change the colour to orange when changing views
+* It's possible to choose past dates on the datepicker  
+
 ## Second iteration  
 **Current features**  
-* The user can log in using Google+ authentication.  
+* ~~The user can log in using Google+ authentication~~  
 
 **Known bugs**  
-* Application does not move to another view after pressing sign in.  
-## Demo application
-**Current features**  
-* The user can log in using Google+ authentication. 
-* The user can create an event, and that event will be displayed in the explore view.  
-
-**Known bugs**  
-* Application does not move to another view after pressing sign in.
-* Explore view is not scrollable.
+* Application does not move to another view after pressing sign in  
