@@ -16,7 +16,7 @@ The system has two roles: creator and searcher. Users means creators and searche
     * There has to be a reasonable amount of time until the trip.
 6. The creator should be able to block searchers from the event. ([Use Case #4](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-4-accepting-users-who-wish-to-join-an-event-issue-view))  
     * Different from deleting because blocking would disallow further joining requests by the searcher.  
-7. The creator should be able to make a private event.  ([Use Case #1](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-1-event-creation-screen-view))  
+7. The creator should be able to make a private event.  ([Use Case #1]https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-1-event-creation-screen-issue-view))  
     * The private event would have a special code that could be distributed.  
     * Searchers with the join the event using the code.  
     * If the necessary amount of travellers isn't reached the creator has the option to make the event public.  
