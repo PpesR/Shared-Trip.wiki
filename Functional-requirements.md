@@ -37,7 +37,7 @@ The system has two roles: creator and searcher. Users means creators and searche
         * Have to be on different dates.
 12. The searcher should be able to leave the travelling group.  ([Use Case #7](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-7-leaving-the-event-issueview))  
     * With a reasonable amount of time before the trip so the creator could look for a new searcher.
-13. The searcher should be able to give a rating to the creator. ([Use Case #6](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-6-rating-users-issue))  
+13. The searcher should be able to give a rating to the creator. ([Use Case #6](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-6-rating-users-issue-view))  
     * So others could see how trustworthy the creator is. 
 14. The searcher should be able to chat with other people in the event. ([Use Case #5](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-5-event-messaging-issue-view))  
     * The searcher can chat with other people, reasons might be:
