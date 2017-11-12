@@ -28,11 +28,11 @@ The system has two roles: creator and searcher. Users means creators and searche
 9. (Nice to have) The creator should be able to delete the event at any given time.  ([Use Case #1](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-1-event-creation-screen-issue-view))  
     * Life is changing so a trip planned months ago could be a no-go 
         * To protect trippers the "any given time" could be switched into a certain time (for example: a day, a week)  
-10. The searcher should be able to explore currently available trips.  ([Use Case #2](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-2--user-searches-for-events-issue-view))  ([Use Case #8](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-8-exploration-view-issueviewmarvel-link))
+10. The searcher should be able to explore currently available trips.  ([Use Case #2](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-2--user-searches-for-events-issueview-events-info))  ([Use Case #8](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-8-exploration-view-issueviewmarvel-link))
     * There would be a list mode and a swiping mode.
         * In list mode the searcher would see trips fitting to their filters in a list.
         * In swiping mode the searcher would see trips fitting to their filters and then swiping to left or right, depending on whether they're interested or not.
-11. The searcher should be able to apply to a trip. ([Use Case #2](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-2--user-searches-for-events-issue-view))    
+11. The searcher should be able to apply to a trip. ([Use Case #2](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-2--user-searches-for-events-issueview-events-info))    
     * Possible to apply to multiple trips.
         * Have to be on different dates.
 12. The searcher should be able to leave the travelling group.  ([Use Case #7](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-7-leaving-the-event-issueview))  
