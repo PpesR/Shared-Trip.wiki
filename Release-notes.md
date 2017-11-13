@@ -5,7 +5,7 @@
 * Create a new event (with or without a picture)  
 * See the event that was created  
 * Join an event  
-* Accept or refuse a tripper
+* Accept or refuse a tripper (admin)  
 * New designs  
 * Search function  
 * Possible to move around using the navigation bar  
