@@ -60,8 +60,9 @@ As the second iteration wasn't the most successful one, we will have to move som
     * Joining an event (Egert, 6 hours) [#24](https://github.com/PpesR/Shared-Trip/issues/24)
 * Logging in and registration  
     * Facebook (Mihkel, 10 hours) [#7](https://github.com/PpesR/Shared-Trip/issues/7)  
-### 4th iteration  
-At the end of the course the application can mainly be used to create an trip to some event and have people join it. 
-Planned functionality for the fourth interation can be seen in the [issue tracker](https://github.com/PpesR/Shared-Trip/issues?q=is%3Aopen+is%3Aissue+milestone%3A%224th+iteration%22).  
 
-There are also some [Nice to Have](https://github.com/PpesR/Shared-Trip/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Nice+to+have%22) functionalities, that were deemed to have low priority.  
+### 4th iteration  
+The main goal is to improve the user experience and to make it more convenient, for example adding ratings to users, polishing the search tool, finding events that are near the user and so on. Planned functionality for the fourth iteration can be seen in the [issue tracker](https://github.com/PpesR/Shared-Trip/issues?q=is%3Aopen+is%3Aissue+milestone%3A%224th+iteration%22).  
+At the end of the course the application can be used to: log in, create a trip to an event and find people to join it.  
+
+There are also some [Nice to Have](https://github.com/PpesR/Shared-Trip/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Nice+to+have%22) functionalities, that were deemed to have low priority, but could make it to the application.    
