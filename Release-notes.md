@@ -5,12 +5,13 @@
 * Create a new event (with or without a picture)  
 * See the event that was created  
 * Join an event  
+* Accept or refuse a tripper
 * New designs  
 * Search function  
 * Possible to move around using the navigation bar  
 
 **Known bugs**  
-* Navigation bar doesn't change the colour to orange when changing views
+* Navigation bar sometimes doesn't change the colour to orange when changing views
 * It's possible to choose past dates on the datepicker  
 
 ## Second iteration  
