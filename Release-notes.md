@@ -2,7 +2,7 @@
 ## Third iteration  
 **Current features**
 * Logging in using Facebook  
-* Create a new event (with or without a picture)  
+* Create a new event (with a random default picture)  
 * See the event that was created  
 * Join an event  
 * Accept or refuse a tripper (admin)  
