@@ -12,7 +12,6 @@
 
 **Known bugs**  
 * Navigation bar sometimes doesn't change the colour to orange when changing views
-* It's possible to choose past dates on the datepicker  
 * Devices using API 24 crash when requesting to join an event (the request goes through)
 
 ## Second iteration  
