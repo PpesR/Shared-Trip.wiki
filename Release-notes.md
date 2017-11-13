@@ -13,6 +13,7 @@
 **Known bugs**  
 * Navigation bar sometimes doesn't change the colour to orange when changing views
 * Devices using API 24 crash when requesting to join an event (the request goes through)
+* End date can be set before start date when creating an event
 
 ## Second iteration  
 **Current features**  
