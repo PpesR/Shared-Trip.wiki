@@ -47,7 +47,7 @@ These are the main objectives we foresee and need to complete. More to come as t
 * Continuous Integration
     * Setting up Continuous Integration (Mark, 4 hours) [#10](https://github.com/PpesR/Shared-Trip/issues/10)  
 ### 3rd iteration  
-As the second iteration wasn't the most successful one, we will have to move some tasks. The most notable features will be listed below, but more can be seen at the [project view](https://github.com/PpesR/Shared-Trip/projects/3).
+As the second iteration wasn't the most successful one, we will have to move some tasks. The most notable features will be listed below, but more can be seen at the [project view](https://github.com/PpesR/Shared-Trip/projects/3).  
 **Frontend** (work can start when we receive designs from the client)  
 * Views  
     * Log in screen (Robert, 8 hours) [#9](https://github.com/PpesR/Shared-Trip/issues/9)  
@@ -61,8 +61,7 @@ As the second iteration wasn't the most successful one, we will have to move som
 * Logging in and registration  
     * Facebook (Mihkel, 10 hours) [#7](https://github.com/PpesR/Shared-Trip/issues/7)  
 ### 4th iteration  
-The fourth iteration will mostly consist of features that are low priority.  
-* Adding an inside application chatting function  
-* The admin is able to delete the event they created  
-* Create onboarding for new users  
-* Ban a user from joining the event again
+At the end of the course the application can mainly be used to create an trip to some event and have people join it. 
+Planned functionality for the fourth interation can be seen in the [issue tracker](https://github.com/PpesR/Shared-Trip/issues?q=is%3Aopen+is%3Aissue+milestone%3A%224th+iteration%22).  
+
+There are also some [Nice to Have](https://github.com/PpesR/Shared-Trip/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Nice+to+have%22) functionalities, that were deemed to have low priority.  
