@@ -1,14 +1,13 @@
 ## Non-functional requirements  
 
-Application backend is written mostly in Java, frontend in Ionic + AngularJS.
+Application backend and frontend is written mostly in Java.  
 
 1.	Performance 
 * searching for events will show results in less than 10 seconds 
 * when creating a new event it will be available and shown in less than a minute
-* The application should have 0 CSS mistakes according to CSS Validator
 2.	Availability 
 * will be available 90% of the time (will be down for couple of hours a week) all over the world when Internet access is provided
-* will be able to run on over 95%  Android devices
+* will be able to run on over 95% Android devices
 3. Scalability 
 * search time while browsing will increase linearly depending on the number of restrictions and specifications of search
 4.	Usability 
