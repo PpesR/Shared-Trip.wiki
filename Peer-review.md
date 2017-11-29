@@ -1,5 +1,5 @@
-#Peer Review
-##Code review:
+# Peer Review
+## Code review:
 * When password is not long enough when registering, all fields will be emptied after clicking register button
 * Music player is shown on every screen, after changing screen does not work properly
 * Only play and pause button work in music player
@@ -19,11 +19,11 @@
 
 
 
-##Acceptance test:
+## Acceptance test:
 *Deleting an item from shopping cart shows no confirmation
 *When adding a new audiobook, error appears stating missing author and narrator
 *Some input fields (country, phone number etc) are missing from the registration page. The password length should be hinted near the field.
 
 
-##Installation Test:
+## Installation Test:
 *Some of our team members had problems cloning the project from GitLab some of the files were missing so we had to download the .zip file and open the project that way. Considering  we only saw a website for the project there is not much we can say about the installation of the project. The website works. 
