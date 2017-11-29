@@ -20,10 +20,10 @@
 
 
 ## Acceptance test:
-*Deleting an item from shopping cart shows no confirmation
-*When adding a new audiobook, error appears stating missing author and narrator
-*Some input fields (country, phone number etc) are missing from the registration page. The password length should be hinted near the field.
+* Deleting an item from shopping cart shows no confirmation
+* When adding a new audiobook, error appears stating missing author and narrator
+* Some input fields (country, phone number etc) are missing from the registration page. The password length should be hinted near the field.
 
 
 ## Installation Test:
-*Some of our team members had problems cloning the project from GitLab some of the files were missing so we had to download the .zip file and open the project that way. Considering  we only saw a website for the project there is not much we can say about the installation of the project. The website works. 
+* Some of our team members had problems cloning the project from GitLab some of the files were missing so we had to download the .zip file and open the project that way. Considering  we only saw a website for the project there is not much we can say about the installation of the project. The website works. 
