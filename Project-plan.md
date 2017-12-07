@@ -1,8 +1,8 @@
 # Project plan  
 ## Roles  
 The roles are subject to change as time goes on. During the first iteration everyone will be analysts. Current roles in the team:  
-**Egert Teesaar** - lead backend developer  
-**Mark Henri Pedoson** - backend developer, lead tester  
+**Egert Teesaar** - backend developer  
+**Mark Henri Pedoson** - lead backend developer, lead tester  
 **Mihkel Vaino** - backend developer  
 **Robert Sepp** - frontend developer, team leader  
 ## Communication means  
