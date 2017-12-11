@@ -1,5 +1,6 @@
 ## 4th iteration  
 **Newest apk** can be found in [application installation](https://github.com/PpesR/Shared-Trip/wiki/Application-installation).  
+
 **Automated tests**  
 [The file with tests](https://github.com/PpesR/Shared-Trip/blob/master/SharedTrip/app/src/androidTest/java/remm/sharedtrip/ExampleInstrumentedTest.java)  
 **Internal accceptance testing**  
