@@ -4,18 +4,21 @@
  ### Precondition: User is logged into the app and has it opened
  ### Primary actor: event creator (typical user)
  ### Main Success Scenario:
-1. The user opens the event creation screen
-2. User is presented with a description box and he/she fills it out.
-3. User is then required to use a picture for the event.
-4. The user is then required to give a short description of people the user would like to take part in the event.
-5. After filling out the forms, user can create the event.
+1. The user opens the event creation screen  
+2. User inserts the destination name  
+3. User inserts a date 
+4. User adds a title
+5. User chooses the means of transportation
+6. User adds the total cost of the trip
+7. User selects how many free spots there are
+8. After filling out the forms, user can create the event
  ### Extensions:
-[5a] Type of event
+[9a] Type of event
 1) User can choose between a private and a public event
-2) User can choose to get a quick invitation code.  
+2) User can choose to get a quick invitation code  
 
-[6*a] Event deletion
-1) Admin can delete the event if she so chooses.  
+[9*a] Event deletion
+1) Admin can delete the event if they choose to do so  
 
 ## Use case 2  USER SEARCHES FOR EVENT(S) ([Issue](https://github.com/PpesR/Shared-Trip/issues/19))([View, Event's info](https://github.com/PpesR/Shared-Trip/wiki/Application-designs#event-view))  
  ### Precondition: User has the application opened
