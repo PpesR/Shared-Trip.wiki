@@ -1,2 +1,15 @@
-## 4th iteration
-**-Coming soon-**
+## 4th iteration  
+
+**Non-functional requirements verification**  
+* "Will be able to run on over 95% Android devices"  
+
+This requirement is controlled by a line of code that can be seen [here](https://github.com/PpesR/Shared-Trip/blob/master/SharedTrip/app/build.gradle#L9). It says that the minimum API level that can use our application is 15.  
+Using statistics from this [page](https://www.statista.com/statistics/271774/share-of-android-platforms-on-mobile-devices-with-android-os/) we see that an overwhelming majority (more than 95%) uses Android version 4.0.3+ (API level 15).
+Every time we try to write something that would not work on those versions we get notified.  
+
+**Release notes**  
+Link to the [release notes](https://github.com/PpesR/Shared-Trip/wiki/Release-notes#third-iteration).  
+
+**Response to the peer-review**  
+Link to the [response](https://github.com/PpesR/Shared-Trip/wiki/Peer-review-response).  
+The review can also be found on the same page.    
