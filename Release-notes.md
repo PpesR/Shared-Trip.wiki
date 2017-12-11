@@ -4,7 +4,7 @@
 Creating an event has been changed (removed tickboxes and adding an image)  
 
 **Known bugs**  
-
+* There's no warning when trying to create an event with end date before start date (event does not get created)
 
 ## Third iteration  
 **Current features**
