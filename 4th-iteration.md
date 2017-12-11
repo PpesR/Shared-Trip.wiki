@@ -8,7 +8,7 @@ Using statistics from this [page](https://www.statista.com/statistics/271774/sha
 Every time we try to write something that would not work on those versions we get notified.  
 
 **Release notes**  
-Link to the [release notes](https://github.com/PpesR/Shared-Trip/wiki/Release-notes#third-iteration).  
+Link to the [release notes](https://github.com/PpesR/Shared-Trip/wiki/Release-notes#fourth-iteration).  
 
 **Response to the peer-review**  
 Link to the [response](https://github.com/PpesR/Shared-Trip/wiki/Peer-review-response).  
