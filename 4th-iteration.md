@@ -1,4 +1,6 @@
 ## 4th iteration  
+**Automated tests**  
+[The file with tests](https://github.com/PpesR/Shared-Trip/blob/master/SharedTrip/app/src/androidTest/java/remm/sharedtrip/ExampleInstrumentedTest.java)  
 **Internal accceptance testing**  
 Covered:
 * [User Case 1: event creation screen](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-1-event-creation-screen-issue-view)  
