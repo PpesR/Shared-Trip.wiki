@@ -15,6 +15,10 @@ This requirement is controlled by a line of code that can be seen [here](https:/
 Using statistics from this [page](https://www.statista.com/statistics/271774/share-of-android-platforms-on-mobile-devices-with-android-os/) we see that an overwhelming majority (more than 95%) uses Android version 4.0.3+ (API level 15).
 Every time we try to write something that would not work on those versions we get notified.  
 
+* "Current users and event data will remain unchanged with new updates and bug fixes"  
+Current users and events are held on a server and the application that gets updated is on the user's device. So there is no interaction when a new version comes out.  
+If the server needs updates then we will make backups to ensure the safety of data.
+
 **Release notes**  
 Link to the [release notes](https://github.com/PpesR/Shared-Trip/wiki/Release-notes#fourth-iteration).  
 
