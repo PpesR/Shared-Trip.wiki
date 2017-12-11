@@ -4,6 +4,7 @@
 * Creating an event has been changed
   * removed tickboxes
   * removed adding an image (only random images are used)  
+* Logging in using Google+  
 
 **Known bugs**  
 * There's no warning when trying to create an event with end date before start date (event does not get created)
