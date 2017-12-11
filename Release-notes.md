@@ -5,9 +5,15 @@
   * removed tickboxes
   * removed adding an image (only random images are used)  
 * Logging in using Google+  
+* Admin rights can be given away  
+* Lots of fragmentising, reformatting and cleaning up (optimisation) 
+* Chat implementation
+* Browse events search bar has been made bigger
+* People can be banned from events
 
 **Known bugs**  
 * There's no warning when trying to create an event with end date before start date (event does not get created)
+* When trying to give away admin rights the application crashes
 
 ## Third iteration  
 **Current features**
