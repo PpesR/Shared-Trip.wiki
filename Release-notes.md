@@ -11,7 +11,7 @@
 * Browse events search bar has been made bigger
 * People can be banned from events
 * Reworked the joining system  
-   * can see notifications on the profile view but can't see who want to join
+   * can see notifications on the profile view but can't see who want to join and can't accept them
 
 **Known bugs**  
 * There's no warning when trying to create an event with end date before start date (event does not get created)
