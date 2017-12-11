@@ -1,4 +1,12 @@
 ## 4th iteration  
+**Internal accceptance testing**  
+Covered:
+* [User Case 1: event creation screen](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-1-event-creation-screen-issue-view)  
+No problems  
+
+* [User Case 2: user searches for events](https://github.com/PpesR/Shared-Trip/wiki/Use-cases#use-case-2--user-searches-for-events-issueview-events-info)  
+Events can only be searched by titles  
+Private events are not implemented yet, so the extension can't be tested.  
 
 **Non-functional requirements verification**  
 * "Will be able to run on over 95% Android devices"  
