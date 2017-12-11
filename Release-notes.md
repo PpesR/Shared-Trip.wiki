@@ -10,10 +10,11 @@
 * Chat implementation
 * Browse events search bar has been made bigger
 * People can be banned from events
+* Reworked the joining system  
+   * can see notifications on the profile view but can't see who want to join
 
 **Known bugs**  
 * There's no warning when trying to create an event with end date before start date (event does not get created)
-* When trying to give away admin rights the application crashes
 * Closing and reopening the application makes the orange bubble go to the first option by default, although another view is shown
 
 ## Third iteration  
