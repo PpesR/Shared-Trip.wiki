@@ -1,4 +1,11 @@
 # Release notes  
+## Fourth iteration  
+**New**  
+Creating an event has been changed (removed tickboxes and adding an image)  
+
+**Known bugs**  
+
+
 ## Third iteration  
 **Current features**
 * Logging in using Facebook  
