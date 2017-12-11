@@ -24,10 +24,10 @@
  ### Precondition: User has the application opened
  ### Primary actor: User who wishes to join an event
  ### Main Success scenario: 
-1. User opens the search function.
-2. User enters keywords for a desired event type and is given results.
-3. User finds a fitting event. [(View)](https://marvelapp.com/2c02ibd/screen/33806631)  
-4. User join it and waits for the admin to approve their request. [(View)](https://marvelapp.com/2c02ibd/screen/33806698)  
+1. User opens the search function
+2. User enters keywords for a desired event type and is given results
+3. User finds a fitting event [(View)](https://marvelapp.com/2c02ibd/screen/33806631)  
+4. User joins it and waits for the admin to approve their request [(View)](https://marvelapp.com/2c02ibd/screen/33806698)  
  ### Extensions:
 [1a] Code
 1) User joined the event via the quickjoin code  
