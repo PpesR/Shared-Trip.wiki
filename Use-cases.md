@@ -39,13 +39,13 @@
  ### Precondition: User has a Facebook or Google+ account
  ### Primary actor: User who wishes to join the application
  ### Main Success scenario: 
-1. User is greeted with an option to choose whether to use Facebook or Google+ for authentication.
-2. User enters their credentials for Facebook/Google+.
-3. User gains access to the application and to it's features.
+1. User is greeted with an option to choose whether to use Facebook or Google+ for authentication
+2. User enters their credentials for Facebook/Google+
+3. User gains access to the application and its features
  ### Extensions:
 [3a] Failed login
-1) User has entered the wrong information and is given an error.
-2) User can continue to try to login again.  
+1) User has entered the wrong information and is given an error  
+2) User can continue to try to login again  
 
 ## Use case 4 ACCEPTING USERS WHO WISH TO JOIN AN EVENT ([Issue](https://github.com/PpesR/Shared-Trip/issues/20)) [(View)](https://marvelapp.com/2c02ibd/screen/33819955)
  ### Precondition: User has an event setup and is waiting for people to join
